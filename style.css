@@ -1,0 +1,392 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Cairo', sans-serif;
+    background:#090909;
+    color:white;
+    padding:20px;
+    position:relative;
+}
+
+/* خلفية متوهجة */
+
+.background{
+    position:absolute;
+    width:700px;
+    height:700px;
+    background:radial-gradient(circle,#ff2f6330,#00000000);
+    filter:blur(80px);
+    animation:move 8s infinite alternate;
+}
+
+@keyframes move{
+
+    0%{
+        transform:translate(-100px,-50px);
+    }
+
+    100%{
+        transform:translate(100px,50px);
+    }
+
+}
+
+.container{
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    max-width:850px;
+
+    background:rgba(255,255,255,0.04);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:35px;
+
+    padding:55px 40px;
+
+    text-align:center;
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.5),
+    0 0 80px rgba(255,47,99,0.08);
+}
+
+.top-icon{
+    font-size:50px;
+    margin-bottom:10px;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#cfcfcf;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+.link-box{
+
+    direction:ltr;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+
+    gap:18px;
+
+    margin-bottom:40px;
+}
+
+.piece{
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    padding:16px 22px;
+
+    border-radius:16px;
+
+    font-size:22px;
+
+    color:#ffffff;
+}
+
+input{
+
+    width:220px;
+
+    padding:17px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,0.09);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    color:white;
+
+    font-size:18px;
+
+    text-align:center;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+input:focus{
+
+    border-color:#ff2f63;
+
+    box-shadow:0 0 20px rgba(255,47,99,0.35);
+}
+
+input::placeholder{
+    color:#bcbcbc;
+}
+
+button{
+
+    border:none;
+
+    padding:18px 70px;
+
+    border-radius:18px;
+
+    background:linear-gradient(45deg,#ff2f63,#ff5b8a);
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 10px 30px rgba(255,47,99,0.3);
+}
+
+button:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:
+    0 15px 40px rgba(255,47,99,0.5);
+}
+
+#message{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    min-height:30px;
+}
+
+@media(max-width:850px){
+
+    .container{
+        padding:45px 25px;
+    }
+
+    h1{
+        font-size:34px;
+    }
+
+    .subtitle{
+        font-size:16px;
+    }
+
+    .link-box{
+        flex-direction:column;
+    }
+
+    input{
+        width:100%;
+    }
+
+    .piece{
+        width:100%;
+        text-align:center;
+    }
+
+}
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: #0b0b0b;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+}
+
+.top-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+/* 🔥 هذا هو السر */
+.link-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap; /* يخليهم في سطر واحد */
+}
+
+/* شكل الـ inputs */
+.link-box input {
+    width: 150px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    color: white;
+}
+
+/* النص الثابت https و -hash */
+.piece.fixed {
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* الزر */
+button {
+    margin-top: 25px;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 30px;
+    background: #ff2d55;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 0 20px rgba(255,45,85,0.5);
+}
+
+/* الهاتف */
+@media (max-width: 768px) {
+    .link-box {
+        flex-wrap: wrap;
+    }
+
+    .link-box input {
+        width: 90%;
+    }
+}
+.link-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    flex-wrap: wrap; /* مهم جداً */
+}
+
+/* العناصر */
+.link-box input,
+.piece.fixed {
+    padding: 12px 14px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* inputs */
+.link-box input {
+    width: 180px;
+    background: rgba(255,255,255,0.08);
+    border: none;
+    color: white;
+    outline: none;
+}
+
+/* الثابت */
+.piece.fixed {
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+}
+
+/* ========================= */
+/* 💻 شاشات كبيرة */
+@media (min-width: 1200px) {
+    .link-box {
+        flex-wrap: nowrap; /* سطر واحد */
+    }
+}
+
+/* 💻 لابتوب */
+@media (max-width: 1200px) {
+    .link-box input {
+        width: 160px;
+    }
+}
+
+/* 📱 تابلت */
+@media (max-width: 900px) {
+    .link-box {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .link-box input {
+        width: 45%;
+    }
+
+    .piece.fixed {
+        width: auto;
+    }
+}
+
+/* 📱 هاتف */
+@media (max-width: 600px) {
+    .link-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .link-box input,
+    .piece.fixed {
+        width: 90%;
+    }
+}

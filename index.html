@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secret Link</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="top-icon">❤️</div>
+
+    <h1>أكملي الرابط السري</h1>
+
+    <p class="subtitle">
+        كل جزء صحيح يقربك من الرسالة الأخيرة...
+    </p>
+
+    <div class="link-box">
+
+        <div class="piece fixed">
+            https://
+        </div>
+
+        <input type="text" id="part1" placeholder="first part">
+
+        <div class="piece fixed">
+            -hash.github.io/
+        </div>
+
+        <input type="text" id="part2" placeholder="second part">
+
+    </div>
+
+    <button onclick="checkLink()">
+        دخول
+    </button>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
